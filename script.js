@@ -1,3 +1,30 @@
+function greet(name) {
+    console.log("Hello " + name + "!");
+}
+function isEven(n) {
+  if (n % 2 === 0) {
+    return "even";
+  } else {
+    return "odd";
+  }
+}
+console.log(isEven(8));   // even
+console.log(isEven(7));   // odd
+function fizzBuzz(n) {
+  if (n % 3 === 0) {
+    return "fizz";
+  } else if (n % 5 === 0) {
+    return "buzz";
+  } else {
+    return n;
+  }
+}
+function double(n) {
+  console.log(n * 2);
+}
+function double(n) {
+  return n * 2;
+}
 names.forEach(function(name) {
     console.log(name);
 }
