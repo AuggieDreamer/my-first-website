@@ -25,6 +25,28 @@ body {
   line-height: 1.6;
 }
 
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--color-ink);
+  color: var(--color-surface);
+  font-weight: 700;
+  transform: translateY(-160%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.skip-link:focus-visible {
+  outline: 3px solid var(--color-surface);
+  outline-offset: 3px;
+}
+
 body[data-background-theme="red"] {
   --color-paper: #ffd6d6;
   --color-muted: #45454d;

@@ -13,6 +13,7 @@
     <title>Home | Gwendolyn Parks</title>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <h1>Gwendolyn Parks</h1>
     <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
@@ -26,7 +27,7 @@
       </div>
     </nav>
   </header>
-  <main class="page-shell">
+  <main class="page-shell" id="main-content">
     <section id="hero" class="hero">
       <p class="eyebrow">Hello, I'm Gwendolyn</p>
       <h2>Learning by building for the web.</h2>
@@ -50,7 +51,7 @@
       </form>
       <p class="weather-status" id="weather-status" role="status" aria-live="polite" aria-atomic="true">Enter a city to see its local weather.</p>
       <section class="weather-output" id="weather-output" aria-labelledby="weather-location" aria-live="polite" aria-atomic="true" hidden>
-        <h3 id="weather-location"></h3>
+        <h3 id="weather-location">Weather location</h3>
         <p id="weather-condition"></p>
         <dl class="weather-metrics">
           <div>
@@ -71,7 +72,7 @@
           </div>
         </dl>
       </section>
-      <p class="weather-attribution">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>.</p>
+      <p class="weather-attribution">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer" aria-label="Open-Meteo (opens in a new tab)">Open-Meteo</a>.</p>
     </section>
   </main>
   <footer class="site-footer">
