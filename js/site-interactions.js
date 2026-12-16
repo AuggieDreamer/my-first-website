@@ -12,3 +12,19 @@ if (menuButton && siteNavigation) {
     siteNavigation.classList.toggle("is-collapsed", isExpanded);
   });
 }
+
+const backgroundButtons = Array.from(document.querySelectorAll(".background-button"));
+
+backgroundButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const theme = button.dataset.backgroundTheme;
+    if (theme !== "red" && theme !== "purple") {
+      throw new Error("A background color button has an invalid theme.");
+    }
+
+    document.body.dataset.backgroundTheme = theme;
+    backgroundButtons.forEach((backgroundButton) => {
+      backgroundButton.setAttribute("aria-pressed", String(backgroundButton === button));
+    });
+  });
+});
