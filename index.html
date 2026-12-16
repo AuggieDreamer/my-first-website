@@ -7,8 +7,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=5">
+    <link rel="stylesheet" href="css/style.css?v=6">
     <script src="js/site-interactions.js?v=1" defer></script>
+    <script src="js/weather.js?v=1" defer></script>
     <title>Home | Gwendolyn Parks</title>
 </head>
 <body>
@@ -27,6 +28,46 @@
       <h2>Learning by building for the web.</h2>
       <p class="hero-copy">I'm learning front-end development by building this site. Here I share what I'm working on and the small features I'm practicing with HTML, CSS, and JavaScript.</p>
       <p class="hero-copy">Outside of coding, I enjoy reading, swimming, and photography.</p>
+    </section>
+    <section class="content-card weather-card" aria-labelledby="weather-heading">
+      <header class="weather-card-intro">
+        <p class="eyebrow">Interactive project</p>
+        <h2 id="weather-heading">Local Weather</h2>
+        <p>Look up current conditions and today's high and low for a city.</p>
+      </header>
+      <form class="weather-form" id="weather-form" novalidate>
+        <div class="form-field">
+          <label for="weather-city">City or town</label>
+          <input id="weather-city" name="city" type="text" autocomplete="address-level2" required aria-invalid="false" aria-describedby="weather-city-hint weather-city-error">
+          <p class="form-hint" id="weather-city-hint">The city name is sent to Open-Meteo to find its forecast; this tool does not request device location.</p>
+          <p class="field-error" id="weather-city-error" hidden></p>
+        </div>
+        <button class="action-button" id="weather-submit" type="submit">Get local weather</button>
+      </form>
+      <p class="weather-status" id="weather-status" role="status" aria-live="polite" aria-atomic="true">Enter a city to see its local weather.</p>
+      <section class="weather-output" id="weather-output" aria-labelledby="weather-location" aria-live="polite" aria-atomic="true" hidden>
+        <h3 id="weather-location"></h3>
+        <p id="weather-condition"></p>
+        <dl class="weather-metrics">
+          <div>
+            <dt>Temperature</dt>
+            <dd id="weather-temperature"></dd>
+          </div>
+          <div>
+            <dt>Feels like</dt>
+            <dd id="weather-feels-like"></dd>
+          </div>
+          <div>
+            <dt>Humidity</dt>
+            <dd id="weather-humidity"></dd>
+          </div>
+          <div>
+            <dt>Today's high / low</dt>
+            <dd id="weather-range"></dd>
+          </div>
+        </dl>
+      </section>
+      <p class="weather-attribution">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>.</p>
     </section>
   </main>
   <footer class="site-footer">

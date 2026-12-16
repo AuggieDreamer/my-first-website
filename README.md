@@ -4,7 +4,7 @@
 
 - `index.html`, `projects.html`, and `about.html` are the Home, Projects, and About/Contact pages.
 - `css/style.css` contains the shared responsive styles.
-- `js/site-interactions.js`, `js/projects.js`, and `js/contact-form.js` contain the mobile navigation, project-board, and form interactions.
+- `js/site-interactions.js`, `js/weather.js`, `js/projects.js`, and `js/contact-form.js` contain the navigation, weather lookup, project interactions, and form validation.
 
 ## Accessibility and visual design
 
@@ -25,6 +25,7 @@
 ## JavaScript interactivity
 
 - The Projects page loads `js/projects.js` separately: its diamond-painting palette buttons recolor the pattern, the tip button updates its text, the idea preview changes style while typing, and the idea list supports adding and removing items.
+- The Home page uses `js/weather.js` to look up a city and display current conditions and today's temperature range from Open-Meteo, with loading, validation, and error messages.
 - Every page uses `js/site-interactions.js` for a keyboard-operable mobile menu that updates `aria-expanded` and toggles navigation without reloading.
 - The About/Contact form has labeled name, subject, email, and message fields; `js/contact-form.js` prevents empty submissions, validates email format, shows field-linked errors, and clears errors as fields are corrected.
 - The About/Contact page also fetches and displays a random fact, with visible loading and failure messages.

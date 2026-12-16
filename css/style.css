@@ -122,6 +122,129 @@ p {
   box-shadow: 0 16px 40px rgb(37 48 71 / 7%);
 }
 
+.weather-card {
+  margin-top: 24px;
+}
+
+.weather-card-intro {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.weather-card-intro .eyebrow {
+  margin: 0;
+}
+
+.weather-form {
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+}
+
+.weather-form .form-field {
+  display: grid;
+  gap: 8px;
+}
+
+.weather-form label {
+  font-weight: 700;
+}
+
+.weather-form input {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 1px solid var(--color-muted);
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font: inherit;
+}
+
+.weather-form input:focus-visible,
+.weather-form button:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.weather-form input[aria-invalid="true"] {
+  border-color: var(--color-error);
+}
+
+.form-hint {
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+}
+
+.weather-status {
+  min-height: 1.6em;
+  margin-top: 16px;
+  color: var(--color-ink);
+}
+
+.weather-output {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-paper);
+}
+
+.weather-output[hidden] {
+  display: none;
+}
+
+.weather-output > h3,
+.weather-output > p {
+  margin: 0;
+}
+
+.weather-output > p {
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.weather-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.weather-metrics div {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-surface);
+}
+
+.weather-metrics dt {
+  color: var(--color-muted);
+}
+
+.weather-metrics dd {
+  margin: 8px 0 0;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.weather-attribution {
+  margin-top: 16px;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.weather-attribution a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
 .eyebrow {
   margin-bottom: 16px;
   color: var(--color-accent);
