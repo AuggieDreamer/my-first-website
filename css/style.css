@@ -398,6 +398,12 @@ p {
   align-items: start;
 }
 
+.about-column {
+  display: grid;
+  gap: 24px;
+  align-items: start;
+}
+
 .contact-card > h2 {
   margin-bottom: 12px;
 }
@@ -410,9 +416,6 @@ p {
 .fact-card {
   display: grid;
   gap: 12px;
-  margin-top: 32px;
-  padding-top: 24px;
-  border-top: 1px solid var(--color-border);
 }
 
 .fact-card h3,

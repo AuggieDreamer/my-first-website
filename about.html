@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=9">
+  <link rel="stylesheet" href="css/style.css?v=10">
   <script src="js/site-interactions.js?v=3" defer></script>
   <title>About &amp; Contact | Gwendolyn Parks</title>
 </head>
@@ -28,24 +28,26 @@
   </header>
   <main class="page-shell" id="main-content">
     <div class="about-layout">
-      <section class="content-card" aria-labelledby="about-heading">
-        <h2 id="about-heading">About Me</h2>
-        <p>I'm Gwendolyn, and I'm learning front-end development by building this website. I'm interested in making pages that are easy to navigate and use on any screen.</p>
-        <figure class="about-image">
-          <img src="images/IMG_7875.jpeg" alt="Gwendolyn taking a selfie in a mirror">
-        </figure>
-        <h3>My Hobbies</h3>
-        <ul class="hobby-grid">
-          <li class="hobby-card">I absolutely love Diamond Painting</li>
-          <li class="hobby-card">I am a 3X NCA Champion</li>
-          <li class="hobby-card">I love playing Fortnite</li>
-        </ul>
-        <section class="fact-card" aria-labelledby="fact-heading">
+      <div class="about-column">
+        <section class="content-card" aria-labelledby="about-heading">
+          <h2 id="about-heading">About Me</h2>
+          <p>I'm Gwendolyn, and I'm learning front-end development by building this website. I'm interested in making pages that are easy to navigate and use on any screen.</p>
+          <figure class="about-image">
+            <img src="images/IMG_7875.jpeg" alt="Gwendolyn taking a selfie in a mirror">
+          </figure>
+          <h3>My Hobbies</h3>
+          <ul class="hobby-grid">
+            <li class="hobby-card">I absolutely love Diamond Painting</li>
+            <li class="hobby-card">I am a 3X NCA Champion</li>
+            <li class="hobby-card">I love playing Fortnite</li>
+          </ul>
+        </section>
+        <section class="content-card fact-card" aria-labelledby="fact-heading">
           <h3 id="fact-heading">A random fact</h3>
           <p id="random-fact" role="status" aria-live="polite" aria-atomic="true">Loading a random fact...</p>
           <button class="action-button" id="fact-button" type="button">Load another fact</button>
         </section>
-      </section>
+      </div>
       <section class="content-card contact-card" aria-labelledby="contact-heading">
         <h2 id="contact-heading">Contact Me</h2>
         <p class="contact-note">Required fields are marked. This demo form validates your message but does not send it.</p>
