@@ -9,30 +9,64 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <title>About | Gwendolyn Parks</title>
+  <title>About &amp; Contact | Gwendolyn Parks</title>
 </head>
 <body>
   <header class="site-header">
     <h1>Gwendolyn Parks</h1>
     <nav class="site-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="about.html" aria-current="page">About me</a>
+      <a href="about.html" aria-current="page">About &amp; Contact</a>
       <a href="projects.html">Projects</a>
     </nav>
   </header>
   <main class="page-shell">
-    <section class="content-card">
-      <h2>About Me</h2>
-      <h3>My Hobbies</h3>
-      <ul class="hobby-grid">
-        <li class="hobby-card">Reading</li>
-        <li class="hobby-card">Swimming</li>
-        <li class="hobby-card">Photography</li>
-      </ul>
-    </section>
+    <div class="about-layout">
+      <section class="content-card" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <h3>My Hobbies</h3>
+        <ul class="hobby-grid">
+          <li class="hobby-card">Reading</li>
+          <li class="hobby-card">Swimming</li>
+          <li class="hobby-card">Photography</li>
+        </ul>
+      </section>
+      <section class="content-card contact-card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact Me</h2>
+        <p class="contact-note">Required fields are marked. This demo form validates your message but does not send it.</p>
+        <form class="contact-form" id="contact-form">
+          <div class="form-field">
+            <label for="contact-name">Name <span class="required-label">(required)</span></label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required aria-invalid="false" aria-describedby="contact-name-error">
+            <p class="field-error" id="contact-name-error" hidden></p>
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email <span class="required-label">(required)</span></label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required aria-invalid="false" aria-describedby="contact-email-error">
+            <p class="field-error" id="contact-email-error" hidden></p>
+          </div>
+          <fieldset class="topic-fieldset">
+            <legend>Topic (optional)</legend>
+            <div class="topic-options">
+              <label><input type="radio" name="topic" value="hello"> Say hello</label>
+              <label><input type="radio" name="topic" value="work"> Ask about my work</label>
+              <label><input type="radio" name="topic" value="other"> Something else</label>
+            </div>
+          </fieldset>
+          <div class="form-field">
+            <label for="contact-message">Message <span class="required-label">(required)</span></label>
+            <textarea id="contact-message" name="message" rows="5" required aria-invalid="false" aria-describedby="contact-message-error"></textarea>
+            <p class="field-error" id="contact-message-error" hidden></p>
+          </div>
+          <button type="submit">Validate message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </form>
+      </section>
+    </div>
   </main>
   <footer class="site-footer">
     <p>&copy; 2026 Gwendolyn Parks</p>
   </footer>
+  <script src="contact-form.js"></script>
 </body>
 </html>
