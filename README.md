@@ -19,3 +19,5 @@
 ## JavaScript interactivity
 
 - The Projects page loads `script.js` separately: the tip button updates its text, the idea preview changes style while typing, and the idea list supports adding and removing items.
+- Every page uses `site-interactions.js` for a keyboard-operable mobile menu that updates `aria-expanded` and toggles navigation without reloading.
+- The About/Contact page uses `contact-form.js` to prevent empty submissions, show field-linked errors, and clear each error as its field is corrected.
