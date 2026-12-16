@@ -63,7 +63,7 @@ if (weatherForm) {
     if (typeof value !== "number" || !Number.isFinite(value)) {
       throw new Error("The weather service returned an invalid temperature.");
     }
-    return `${Math.round(value)} °C`;
+    return `${Math.round(value)} °F`;
   }
 
   function getWeatherDescription(code) {
@@ -96,6 +96,7 @@ if (weatherForm) {
       longitude: String(location.longitude),
       current: "temperature_2m,relative_humidity_2m,apparent_temperature,weather_code",
       daily: "temperature_2m_max,temperature_2m_min",
+      temperature_unit: "fahrenheit",
       forecast_days: "1",
       timezone: "auto"
     });
