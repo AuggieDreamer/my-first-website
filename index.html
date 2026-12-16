@@ -1,24 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Page</title>
+    <meta name="theme-color" content="#f7f3ed">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Home | Gwendolyn Parks</title>
 </head>
 <body>
-  <header>
-    <h1>Hi, Welcome to my Page!</h1>
-    <nav>
-    <a href="index.html">Home</a>
-<a href="about.html">About me</a>
-<a href="projects.html">Projects</a>
+  <header class="site-header">
+    <h1>Gwendolyn Parks</h1>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About me</a>
+      <a href="projects.html">Projects</a>
     </nav>
-</nav>
-</header>
-
-    <p>I'm Glad you're here!</p>
-    <p> This is testing</p>
-    
+  </header>
+  <main class="page-shell">
+    <section id="hero" class="hero">
+      <p class="eyebrow">Welcome</p>
+      <h2>Hi, glad you're here!</h2>
+      <p class="hero-copy">This is my first website, where I'm learning and sharing a little about myself.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Gwendolyn Parks</p>
+  </footer>
 </body>
 </html>

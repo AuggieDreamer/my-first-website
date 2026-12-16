@@ -1,59 +1,218 @@
-/* DEV.140 · Week 3 · Lecture 5 · START: your stylesheet. Follow along, one rule at a time. */
 * {
   box-sizing: border-box;
 }
 
- body {
-  font-family: 'Times New Roman', Times, serif;
-  font-size: 18px;
-  line-height: 1.6;
-  background-color: azure;
-  color: black;
-  margin: 0;
+:root {
+  color-scheme: light;
+  --color-paper: #f7f3ed;
+  --color-surface: #fffdfa;
+  --color-ink: #253047;
+  --color-muted: #65717a;
+  --color-primary: #315f72;
+  --color-accent: #d17b5b;
+  --color-border: #e5ddd2;
+  --font-body: "DM Sans", sans-serif;
+  --font-heading: "Lora", Georgia, serif;
 }
 
-h1, h2, h3 {
-font-family: 'Courier New', Courier, monospace;
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-heading);
+  line-height: 1.2;
 }
 
 h1 {
-  color:#000066;
-  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
 }
 
-main {
-  padding: 0 24px;
+h2 {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+}
+
+h3 {
+  font-size: 1.25rem;
 }
 
 p {
-  font-size: 18px;
+  margin: 0;
 }
 
-.note {
-  color: #330066;
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px max(24px, calc((100% - 1120px) / 2));
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.site-header h1 {
+  color: var(--color-primary);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.site-nav a {
+  padding: 8px 16px;
+  border-radius: 999px;
+  color: var(--color-ink);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a[aria-current="page"] {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.page-shell {
+  width: min(100% - 48px, 1120px);
+  min-height: calc(100vh - 177px);
+  margin: 0 auto;
+  padding: 48px 0;
 }
 
 #hero {
-  background-color: #ffffff;
-  padding: 32px;
-  margin-bottom: 32px;
+  padding: clamp(32px, 7vw, 72px);
+  border: 1px solid var(--color-border);
+  border-radius: 24px;
+  background: var(--color-surface);
+  box-shadow: 0 16px 40px rgb(37 48 71 / 7%);
 }
 
-header {
-  padding: 24px;
-  border-bottom: 4px solid #330033;
-  margin-bottom: 32px;
+.eyebrow {
+  margin-bottom: 16px;
+  color: var(--color-accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
-.card {
-  background-color: #ffffff;
-  border: 2px solid #000080;
-  padding: 24px;
+.hero h2 {
+  max-width: 15ch;
+  margin-bottom: 16px;
+}
+
+.hero-copy {
+  max-width: 60ch;
+  color: var(--color-muted);
+  font-size: 1.125rem;
+}
+
+.content-card {
+  padding: clamp(24px, 5vw, 40px);
+  border: 1px solid var(--color-border);
+  border-radius: 24px;
+  background: var(--color-surface);
+  box-shadow: 0 16px 40px rgb(37 48 71 / 5%);
+}
+
+.content-card > h2 {
   margin-bottom: 24px;
 }
 
-footer {
-  padding: 16px 24px;
- border-top: 1px solid #330033;
- margin-top: 32px;
+.content-card > h3 {
+  margin-bottom: 16px;
+}
+
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hobby-card {
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-paper);
+  font-weight: 600;
+}
+
+.project-copy {
+  color: var(--color-muted);
+}
+
+.site-footer {
+  padding: 24px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-shell {
+    min-height: calc(100vh - 225px);
+    padding: 32px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-header {
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    text-align: center;
+  }
+
+  .site-nav {
+    justify-content: center;
+    gap: 0;
+  }
+
+  .site-nav a {
+    padding: 8px 12px;
+  }
+
+  .page-shell {
+    width: calc(100% - 32px);
+    padding: 24px 0;
+  }
+
+  #hero,
+  .content-card {
+    border-radius: 16px;
+  }
+
+  .hobby-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .hobby-card {
+    min-height: 72px;
+    padding: 16px;
+  }
 }
