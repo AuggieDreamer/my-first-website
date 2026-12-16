@@ -15,3 +15,7 @@
 
 - **Proximity:** I grouped each project's title, description, and facts together, and kept related form labels beside their controls.
 - **Similarity:** I reused the same terracotta and teal palette, typography, and card styling across all three pages.
+
+## JavaScript interactivity
+
+- The Projects page loads `script.js` separately: the tip button updates its text, the idea preview changes style while typing, and the idea list supports adding and removing items.

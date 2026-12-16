@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=2">
+  <script src="script.js?v=1" defer></script>
   <title>Projects | Gwendolyn Parks</title>
 </head>
 <body>
@@ -47,10 +48,39 @@
         </aside>
       </div>
     </section>
+    <section class="content-card idea-board" aria-labelledby="idea-board-heading">
+      <header class="idea-board-intro">
+        <p class="eyebrow">Try it out</p>
+        <h2 id="idea-board-heading">Project Idea Board</h2>
+        <p class="project-copy">Try the button, preview an idea as you type, or build a list of ideas.</p>
+      </header>
+      <div class="idea-board-grid">
+        <div class="idea-board-tools">
+          <section class="idea-tip-card" aria-labelledby="tip-heading">
+            <h3 id="tip-heading">A small project tip</h3>
+            <p id="project-tip" class="project-tip" aria-live="polite">Click the button for a project tip.</p>
+            <button id="tip-button" class="action-button" type="button">Show a project tip</button>
+          </section>
+          <form id="idea-form" class="idea-form">
+            <label for="idea-input">New project idea</label>
+            <input id="idea-input" name="idea" type="text" maxlength="80" aria-invalid="false" aria-describedby="idea-hint idea-error">
+            <p id="idea-hint" class="idea-hint">Up to 80 characters.</p>
+            <p id="idea-preview" class="idea-preview">Your idea preview will appear here.</p>
+            <p id="idea-error" class="idea-error" hidden></p>
+            <button class="action-button" type="submit">Add idea</button>
+          </form>
+        </div>
+        <section class="idea-list-panel" aria-labelledby="idea-list-heading">
+          <h3 id="idea-list-heading">Your ideas</h3>
+          <p id="idea-empty" class="idea-empty">No ideas yet. Add one to get started.</p>
+          <ul id="idea-list" class="idea-list" aria-labelledby="idea-list-heading"></ul>
+          <p id="idea-status" class="idea-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </section>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <p>&copy; 2026 Gwendolyn Parks</p>
   </footer>
-<script src="script.js"></script>
 </body>
 </html>

@@ -1,45 +1,85 @@
-function greet(name) {
-    console.log("Hello " + name + "!");
-}
-function isEven(n) {
-  if (n % 2 === 0) {
-    return "even";
-  } else {
-    return "odd";
+const tipButton = document.getElementById("tip-button");
+const projectTip = document.getElementById("project-tip");
+const ideaForm = document.getElementById("idea-form");
+
+if (tipButton && projectTip && ideaForm) {
+  const ideaInput = document.getElementById("idea-input");
+  const ideaPreview = document.getElementById("idea-preview");
+  const ideaError = document.getElementById("idea-error");
+  const ideaList = document.getElementById("idea-list");
+  const emptyState = document.getElementById("idea-empty");
+  const ideaStatus = document.getElementById("idea-status");
+  const tips = [
+    "Start with one small feature you can finish today.",
+    "Sketch the layout before adding details.",
+    "Test the page at mobile size as you build."
+  ];
+  let tipIndex = 0;
+
+  if (!ideaInput || !ideaPreview || !ideaError || !ideaList || !emptyState || !ideaStatus) {
+    throw new Error("The project idea board is missing a required element.");
   }
-}
-console.log(isEven(8));   // even
-console.log(isEven(7));   // odd
-function fizzBuzz(n) {
-  if (n % 3 === 0) {
-    return "fizz";
-  } else if (n % 5 === 0) {
-    return "buzz";
-  } else {
-    return n;
-  }
-}
-function double(n) {
-  console.log(n * 2);
-}
-function double(n) {
-  return n * 2;
-}
-names.forEach(function(name) {
-    console.log(name);
-}
-for (let i = 0; i < names.length; i++) {
-    console.log(names[i]);
-} 
-names.forEach(function(name) {
-    if (name.length > 4 ) {
-        console.log("Hello " + name + "!");
+
+  tipButton.addEventListener("click", () => {
+    projectTip.textContent = tips[tipIndex];
+    tipIndex = (tipIndex + 1) % tips.length;
+    tipButton.textContent = "Show another tip";
+  });
+
+  ideaInput.addEventListener("input", () => {
+    const idea = ideaInput.value.trim();
+    ideaPreview.textContent = idea || "Your idea preview will appear here.";
+    ideaPreview.classList.toggle("has-text", Boolean(idea));
+
+    if (idea) {
+      ideaInput.setAttribute("aria-invalid", "false");
+      ideaError.textContent = "";
+      ideaError.hidden = true;
     }
-});
-for (let i = 0; i <prices.length; i++) {
-    console.log(prices);
+  });
+
+  ideaForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const idea = ideaInput.value.trim();
+
+    if (!idea) {
+      ideaInput.setAttribute("aria-invalid", "true");
+      ideaError.textContent = "Enter an idea before adding it.";
+      ideaError.hidden = false;
+      ideaStatus.textContent = "Please enter a project idea.";
+      ideaInput.focus();
+      return;
+    }
+
+    const ideaItem = document.createElement("li");
+    const ideaText = document.createElement("span");
+    const removeButton = document.createElement("button");
+
+    ideaItem.className = "idea-item";
+    ideaText.textContent = idea;
+    removeButton.className = "remove-idea";
+    removeButton.type = "button";
+    removeButton.textContent = "Remove";
+    removeButton.setAttribute("aria-label", `Remove idea: ${idea}`);
+    removeButton.addEventListener("click", () => {
+      ideaItem.remove();
+      emptyState.hidden = ideaList.children.length > 0;
+      ideaStatus.textContent = `Removed "${idea}".`;
+    });
+
+    ideaItem.appendChild(ideaText);
+    ideaItem.appendChild(removeButton);
+    ideaList.appendChild(ideaItem);
+    emptyState.hidden = true;
+    ideaStatus.textContent = `Added "${idea}".`;
+    ideaInput.value = "";
+    ideaInput.setAttribute("aria-invalid", "false");
+    ideaError.textContent = "";
+    ideaError.hidden = true;
+    ideaPreview.textContent = "Your idea preview will appear here.";
+    ideaPreview.classList.remove("has-text");
+    ideaInput.focus();
+  });
+
+  ideaForm.noValidate = true;
 }
-let total = 0;
-prices.forEach(function(price) {
-    total = total + price;
-});
