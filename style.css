@@ -110,7 +110,7 @@ p {
 }
 
 .hero .eyebrow {
-  color: #925039;
+  color: var(--color-ink);
 }
 
 .hero h2 {
