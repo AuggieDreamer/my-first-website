@@ -25,7 +25,8 @@
 ## JavaScript interactivity
 
 - The Projects page loads `js/projects.js` separately: its diamond-painting palette buttons recolor the pattern, the tip button updates its text, the idea preview changes style while typing, and the idea list supports adding and removing items.
-- Every page's navigation includes red and purple background buttons with keyboard support and announced pressed states.
+- Every page's navigation includes red and purple background buttons with keyboard support and announced pressed states; selecting one recolors the page, header, and footer.
+- The red and purple themes keep text contrast accessible: muted text measures at least 6.98:1, and white text on both color buttons exceeds 7:1.
 - The Home page uses `js/weather.js` to look up a city and display current conditions and today's temperature range in Fahrenheit from Open-Meteo, with loading, validation, and error messages.
 - Every page uses `js/site-interactions.js` for a keyboard-operable mobile menu that updates `aria-expanded` and toggles navigation without reloading.
 - The About/Contact form has labeled name, subject, email, and message fields; `js/contact-form.js` prevents empty submissions, validates email format, shows field-linked errors, and clears errors as fields are corrected.

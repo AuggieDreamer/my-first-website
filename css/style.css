@@ -26,11 +26,20 @@ body {
 }
 
 body[data-background-theme="red"] {
-  --color-paper: #fff7f7;
+  --color-paper: #ffd6d6;
+  --color-muted: #45454d;
+  --color-accent: #75212a;
 }
 
 body[data-background-theme="purple"] {
-  --color-paper: #faf7ff;
+  --color-paper: #e6d6ff;
+  --color-muted: #45454d;
+  --color-accent: #54258a;
+}
+
+body[data-background-theme] .site-header,
+body[data-background-theme] .site-footer {
+  background: var(--color-paper);
 }
 
 h1,
