@@ -21,10 +21,31 @@
     </nav>
   </header>
   <main class="page-shell">
-    <section class="content-card">
-      <h2>My Projects</h2>
-      <h3>Project One</h3>
-      <p class="project-copy">I'm currently working on my first website.</p>
+    <section aria-labelledby="projects-heading">
+      <header class="projects-intro">
+        <p class="eyebrow">What I'm working on</p>
+        <h2 id="projects-heading">My Projects</h2>
+      </header>
+      <div class="project-layout">
+        <article class="project-card project-feature">
+          <p class="project-number">PROJECT 01</p>
+          <h3>Project One</h3>
+          <p class="project-copy">I'm currently working on my first website.</p>
+        </article>
+        <aside class="project-card project-details" aria-label="Project details">
+          <p class="eyebrow">Project details</p>
+          <dl class="project-facts">
+            <div>
+              <dt>Status</dt>
+              <dd>In progress</dd>
+            </div>
+            <div>
+              <dt>Type</dt>
+              <dd>Personal website</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
     </section>
   </main>
   <footer class="site-footer">
