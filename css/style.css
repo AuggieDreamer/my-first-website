@@ -214,14 +214,15 @@ p {
 }
 
 .hero-image {
-  min-height: 320px;
-  max-height: 420px;
+  width: min(100%, 180px);
+  aspect-ratio: 3 / 4;
   overflow: hidden;
   border-radius: 16px;
 }
 
 .about-image {
-  max-width: 360px;
+  width: min(100%, 150px);
+  aspect-ratio: 3 / 4;
   margin: 24px 0;
   overflow: hidden;
   border-radius: 16px;
@@ -938,9 +939,7 @@ p {
   }
 
   .hero-image {
-    width: 100%;
-    min-height: 280px;
-    max-height: 380px;
+    justify-self: center;
   }
 
   .about-layout {
