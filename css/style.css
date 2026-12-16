@@ -394,18 +394,23 @@ p {
 .about-layout {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-areas:
+    "about contact"
+    "fact contact";
   gap: 24px;
   align-items: start;
 }
 
-.about-column {
-  display: grid;
-  gap: 24px;
-  align-items: start;
+.about-card {
+  grid-area: about;
 }
 
 .contact-card > h2 {
   margin-bottom: 12px;
+}
+
+.contact-card {
+  grid-area: contact;
 }
 
 .contact-note {
@@ -416,6 +421,7 @@ p {
 .fact-card {
   display: grid;
   gap: 12px;
+  grid-area: fact;
 }
 
 .fact-card h3,
@@ -947,6 +953,10 @@ p {
 
   .about-layout {
     grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "about"
+      "fact"
+      "contact";
   }
 
   .page-shell {
