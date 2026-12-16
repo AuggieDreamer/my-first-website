@@ -7,6 +7,7 @@
 - I ran WAVE on [Home](https://wave.webaim.org/report#/https://auggiedreamer.github.io/my-first-website/), [About](https://wave.webaim.org/report#/https://auggiedreamer.github.io/my-first-website/about.html), and [Projects](https://wave.webaim.org/report#/https://auggiedreamer.github.io/my-first-website/projects.html); Home and About had no errors, while Projects had three contrast errors.
 - I darkened the shared terracotta accent from `#D17B5B` to `#925039`; the project intro label now measures 5.54:1 on paper and the project number measures 6.03:1 on the card.
 - I changed the Project Details label to the light surface color on teal, which measures 6.87:1.
+- I reran WAVE after these fixes, and all three pages now have zero errors and zero contrast errors.
 - I checked every text-color pair with WebAIM: ink on paper/surface is 11.9:1/12.9:1, muted text is 4.52:1/4.92:1, terracotta is 5.54:1/6.03:1, teal/surface and light text/teal are 6.87:1 and 5.45:1, and form error text is 8.02:1.
 - The About/Contact form uses visible labels, a fieldset and legend for topic choices, field-level error descriptions, and an announced validation status; it validates locally but does not send messages.
 
