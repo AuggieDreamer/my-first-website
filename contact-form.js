@@ -12,6 +12,9 @@ if (form) {
       if (field instanceof HTMLTextAreaElement) {
         return "Enter a message.";
       }
+      if (field.id === "contact-subject") {
+        return "Enter a subject.";
+      }
       return "Enter your name.";
     }
 
@@ -59,4 +62,37 @@ if (form) {
   });
 
   form.noValidate = true;
+}
+
+const fact = document.getElementById("random-fact");
+const factButton = document.getElementById("fact-button");
+
+if (fact && factButton) {
+  function loadRandomFact() {
+    fact.textContent = "Loading a random fact...";
+    factButton.disabled = true;
+
+    fetch("https://uselessfacts.jsph.pl/api/v2/facts/random?language=en")
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`Fact service returned ${response.status}.`);
+        }
+        return response.json();
+      })
+      .then((data) => {
+        if (typeof data.text !== "string" || !data.text.trim()) {
+          throw new Error("Fact service returned an empty fact.");
+        }
+        fact.textContent = data.text;
+      })
+      .catch(() => {
+        fact.textContent = "The random fact couldn't be loaded. Please try again.";
+      })
+      .finally(() => {
+        factButton.disabled = false;
+      });
+  }
+
+  factButton.addEventListener("click", loadRandomFact);
+  loadRandomFact();
 }

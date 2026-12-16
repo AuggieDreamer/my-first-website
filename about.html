@@ -43,6 +43,11 @@
             <p class="field-error" id="contact-name-error" hidden></p>
           </div>
           <div class="form-field">
+            <label for="contact-subject">Subject <span class="required-label">(required)</span></label>
+            <input id="contact-subject" name="subject" type="text" required aria-invalid="false" aria-describedby="contact-subject-error">
+            <p class="field-error" id="contact-subject-error" hidden></p>
+          </div>
+          <div class="form-field">
             <label for="contact-email">Email <span class="required-label">(required)</span></label>
             <input id="contact-email" name="email" type="email" autocomplete="email" required aria-invalid="false" aria-describedby="contact-email-error">
             <p class="field-error" id="contact-email-error" hidden></p>
@@ -63,6 +68,11 @@
           <button type="submit">Validate message</button>
           <p class="form-status" id="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
         </form>
+        <section class="fact-card" aria-labelledby="fact-heading">
+          <h3 id="fact-heading">A random fact</h3>
+          <p id="random-fact" role="status" aria-live="polite" aria-atomic="true">Loading a random fact...</p>
+          <button class="action-button" id="fact-button" type="button">Load another fact</button>
+        </section>
       </section>
     </div>
   </main>

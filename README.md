@@ -20,4 +20,5 @@
 
 - The Projects page loads `script.js` separately: the tip button updates its text, the idea preview changes style while typing, and the idea list supports adding and removing items.
 - Every page uses `site-interactions.js` for a keyboard-operable mobile menu that updates `aria-expanded` and toggles navigation without reloading.
-- The About/Contact page uses `contact-form.js` to prevent empty submissions, show field-linked errors, and clear each error as its field is corrected.
+- The About/Contact form has labeled name, subject, email, and message fields; `contact-form.js` prevents empty submissions, validates email format, shows field-linked errors, and clears errors as fields are corrected.
+- The About/Contact page also fetches and displays a random fact, with visible loading and failure messages.
