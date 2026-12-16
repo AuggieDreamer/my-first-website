@@ -336,7 +336,7 @@ p {
 
 .project-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(220px, 0.8fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
   align-items: stretch;
 }
@@ -372,13 +372,30 @@ p {
   color: var(--color-muted);
 }
 
-.project-details {
+.project-meta {
+  margin-top: 16px;
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.project-weather {
+  display: flex;
+  min-height: 280px;
+  flex-direction: column;
+  justify-content: center;
   background: var(--color-primary);
   color: var(--color-surface);
 }
 
-.project-details .eyebrow {
+.project-weather .project-number,
+.project-weather .project-copy,
+.project-weather .project-meta {
   color: var(--color-surface);
+}
+
+.project-weather .project-copy {
+  color: #dce5e8;
 }
 
 .idea-board {
@@ -552,28 +569,6 @@ p {
   min-height: 1.6em;
   margin-top: 12px;
   color: var(--color-ink);
-}
-
-.project-facts {
-  margin: 24px 0 0;
-}
-
-.project-facts div {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 16px 0;
-  border-top: 1px solid rgb(255 253 250 / 28%);
-}
-
-.project-facts dt {
-  color: #dce5e8;
-}
-
-.project-facts dd {
-  margin: 0;
-  font-weight: 600;
-  text-align: right;
 }
 
 .site-footer {
