@@ -398,6 +398,122 @@ p {
   color: #dce5e8;
 }
 
+.diamond-studio {
+  margin-top: 24px;
+}
+
+.diamond-studio-intro {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.diamond-studio-intro .eyebrow {
+  margin: 0;
+}
+
+.diamond-studio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: center;
+}
+
+.diamond-art {
+  --diamond-color-1: #b8323f;
+  --diamond-color-2: #e76f51;
+  --diamond-color-3: #f4a261;
+  --diamond-color-4: #f6bd60;
+  width: min(100%, 320px);
+  aspect-ratio: 1;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+  justify-self: center;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-paper);
+}
+
+.diamond-art[data-palette="ocean"] {
+  --diamond-color-1: #0b7285;
+  --diamond-color-2: #1971c2;
+  --diamond-color-3: #4dabf7;
+  --diamond-color-4: #74c0fc;
+}
+
+.diamond-art[data-palette="garden"] {
+  --diamond-color-1: #2b8a3e;
+  --diamond-color-2: #82c91e;
+  --diamond-color-3: #a9e34b;
+  --diamond-color-4: #40c057;
+}
+
+.diamond-tile {
+  aspect-ratio: 1;
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  transition: background-color 180ms ease;
+}
+
+.diamond-tile[data-tone="1"] {
+  background: var(--diamond-color-1);
+}
+
+.diamond-tile[data-tone="2"] {
+  background: var(--diamond-color-2);
+}
+
+.diamond-tile[data-tone="3"] {
+  background: var(--diamond-color-3);
+}
+
+.diamond-tile[data-tone="4"] {
+  background: var(--diamond-color-4);
+}
+
+.diamond-controls > p:first-child {
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.palette-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.palette-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.palette-swatch {
+  width: 16px;
+  height: 16px;
+  border: 1px solid rgb(255 253 250 / 65%);
+  border-radius: 50%;
+}
+
+.sunset-swatch {
+  background: #e76f51;
+}
+
+.ocean-swatch {
+  background: #1971c2;
+}
+
+.garden-swatch {
+  background: #40c057;
+}
+
+.diamond-status {
+  min-height: 1.6em;
+  margin-top: 16px;
+  color: var(--color-ink);
+}
+
 .idea-board {
   margin-top: 24px;
 }
@@ -526,6 +642,11 @@ p {
   background: var(--color-ink);
 }
 
+.action-button:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
 .idea-list {
   display: grid;
   gap: 12px;
@@ -608,7 +729,8 @@ p {
     min-height: 240px;
   }
 
-  .idea-board-grid {
+  .idea-board-grid,
+  .diamond-studio-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 16px;
   }

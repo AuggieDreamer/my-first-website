@@ -24,7 +24,7 @@
 
 ## JavaScript interactivity
 
-- The Projects page loads `js/projects.js` separately: the tip button updates its text, the idea preview changes style while typing, and the idea list supports adding and removing items.
+- The Projects page loads `js/projects.js` separately: its diamond-painting palette buttons recolor the pattern, the tip button updates its text, the idea preview changes style while typing, and the idea list supports adding and removing items.
 - Every page uses `js/site-interactions.js` for a keyboard-operable mobile menu that updates `aria-expanded` and toggles navigation without reloading.
 - The About/Contact form has labeled name, subject, email, and message fields; `js/contact-form.js` prevents empty submissions, validates email format, shows field-linked errors, and clears errors as fields are corrected.
 - The About/Contact page also fetches and displays a random fact, with visible loading and failure messages.

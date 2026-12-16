@@ -83,3 +83,27 @@ if (tipButton && projectTip && ideaForm) {
 
   ideaForm.noValidate = true;
 }
+
+const diamondArt = document.getElementById("diamond-art");
+const diamondStatus = document.getElementById("diamond-status");
+const paletteButtons = Array.from(document.querySelectorAll(".palette-button"));
+
+if (diamondArt && diamondStatus && paletteButtons.length > 0) {
+  paletteButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const palette = button.dataset.palette;
+      if (!palette) {
+        throw new Error("A diamond painting palette is missing its color name.");
+      }
+
+      const paletteName = button.textContent.trim();
+      diamondArt.dataset.palette = palette;
+      diamondArt.setAttribute("aria-label", `Diamond painting preview in the ${paletteName} palette.`);
+      diamondStatus.textContent = `${paletteName} palette selected.`;
+
+      paletteButtons.forEach((paletteButton) => {
+        paletteButton.setAttribute("aria-pressed", String(paletteButton === button));
+      });
+    });
+  });
+}

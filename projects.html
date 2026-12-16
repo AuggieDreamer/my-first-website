@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
   <script src="js/site-interactions.js?v=1" defer></script>
   <script src="js/projects.js?v=1" defer></script>
   <title>Projects | Gwendolyn Parks</title>
@@ -41,6 +41,51 @@
           <p class="project-copy">A planned dashboard for checking current conditions and a short forecast for your area in a clear, accessible layout.</p>
           <p class="project-meta">Status: Planned</p>
         </article>
+      </div>
+    </section>
+    <section class="content-card diamond-studio" aria-labelledby="diamond-studio-heading">
+      <header class="diamond-studio-intro">
+        <p class="eyebrow">Interactive project</p>
+        <h2 id="diamond-studio-heading">Diamond Painting</h2>
+        <p class="project-copy">Try different color palettes and see how they change this diamond painting pattern.</p>
+      </header>
+      <div class="diamond-studio-grid">
+        <div class="diamond-art" id="diamond-art" data-palette="sunset" role="img" aria-label="Diamond painting preview in the Sunset palette">
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="2" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="2" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="3" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="2" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="2" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="3" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="4" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="3" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="2" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="2" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="3" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="2" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="2" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+          <span class="diamond-tile" data-tone="1" aria-hidden="true"></span>
+        </div>
+        <div class="diamond-controls">
+          <p>Choose a color palette</p>
+          <div class="palette-buttons" role="group" aria-label="Diamond painting color palettes">
+            <button class="action-button palette-button" type="button" data-palette="sunset" aria-pressed="true"><span class="palette-swatch sunset-swatch" aria-hidden="true"></span>Sunset</button>
+            <button class="action-button palette-button" type="button" data-palette="ocean" aria-pressed="false"><span class="palette-swatch ocean-swatch" aria-hidden="true"></span>Ocean</button>
+            <button class="action-button palette-button" type="button" data-palette="garden" aria-pressed="false"><span class="palette-swatch garden-swatch" aria-hidden="true"></span>Garden</button>
+          </div>
+          <p class="diamond-status" id="diamond-status" role="status" aria-live="polite" aria-atomic="true">Sunset palette selected.</p>
+        </div>
       </div>
     </section>
     <section class="content-card idea-board" aria-labelledby="idea-board-heading">
