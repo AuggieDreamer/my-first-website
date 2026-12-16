@@ -395,8 +395,7 @@ p {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   grid-template-areas:
-    "about contact"
-    "fact contact";
+    "about contact";
   gap: 24px;
   align-items: start;
 }
@@ -421,7 +420,6 @@ p {
 .fact-card {
   display: grid;
   gap: 12px;
-  grid-area: fact;
 }
 
 .fact-card h3,
@@ -955,7 +953,6 @@ p {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
       "about"
-      "fact"
       "contact";
   }
 
